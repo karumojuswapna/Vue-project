@@ -1,0 +1,47 @@
+/* Page Layout */
+.v-container {
+  max-width: 900px;
+  margin: auto;
+  padding-top: 20px;
+}
+
+/* Title Section */
+h1 {
+  font-weight: 700;
+  font-size: 32px;
+  letter-spacing: -1px;
+  color: #2b2b2b;
+}
+
+p {
+  font-size: 15px;
+  color: #777;
+}
+
+/* Form Card */
+.robot-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border: none;
+}
+
+/* Buttons */
+.v-btn {
+  border-radius: 10px !important;
+  text-transform: none !important;
+  font-weight: 600;
+}
+
+/* Text Inputs */
+.v-text-field .v-input__control,
+.v-select .v-input__control {
+  background: #fafafa;
+  border-radius: 10px;
+  padding-left: 10px;
+}
+
+/* Snackbar */
+.v-snackbar {
+  border-radius: 8px;
+}
